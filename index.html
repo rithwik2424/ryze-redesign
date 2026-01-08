@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryze.ai | Let AI Manage Your Ads</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Ryze.ai</span>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-links">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="services.html">Solutions</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#case-studies">Case Studies</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                    
+                    <div class="nav-actions">
+                        <a href="#" class="btn btn-ghost">Sign In</a>
+                        <a href="#demo" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> Get Started
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">LET AI MANAGE</span>
+                        <br>YOUR DIGITAL ADS
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Automate keyword optimization, creative analysis, budget allocation, 
+                        and account audits with our advanced AI platform.
+                    </p>
+                    
+                    <div class="hero-form">
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email" class="form-input">
+                            <button class="btn btn-primary btn-large">
+                                Get Started
+                            </button>
+                        </div>
+                        <p class="form-note">
+                            <i class="fas fa-shield-alt"></i> No credit card required
+                        </p>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">1.2x</span>
+                            <span class="stat-label">ROAS Increase</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">45%</span>
+                            <span class="stat-label">Cost Reduction</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">88%</span>
+                            <span class="stat-label">Creative Score</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-dashboard">
+                    <div class="dashboard-preview">
+                        <div class="dashboard-tabs">
+                            <button class="tab active">Dashboard</button>
+                            <button class="tab">Reports</button>
+                        </div>
+                        
+                        <div class="dashboard-content">
+                            <!-- Keyword Optimization Module -->
+                            <div class="dashboard-module">
+                                <div class="module-header">
+                                    <h4><i class="fas fa-search"></i> Keyword Optimization</h4>
+                                    <span class="module-status">Live</span>
+                                </div>
+                                
+                                <div class="keyword-list">
+                                    <div class="keyword-item">
+                                        <div class="keyword-info">
+                                            <span class="keyword-text">dinner delivery service</span>
+                                            <span class="keyword-traffic">High traffic</span>
+                                        </div>
+                                        <div class="keyword-metrics">
+                                            <span class="metric-value">$4.3</span>
+                                            <span class="metric-label">CPC</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="keyword-item">
+                                        <div class="keyword-info">
+                                            <span class="keyword-text">best dinner restaurant</span>
+                                            <span class="keyword-traffic">Medium traffic</span>
+                                        </div>
+                                        <div class="keyword-metrics">
+                                            <span class="metric-value">$2.7</span>
+                                            <span class="metric-label">CPC</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="keyword-item">
+                                        <div class="keyword-info">
+                                            <span class="keyword-text">free dinner easy</span>
+                                            <span class="keyword-traffic">Low traffic</span>
+                                        </div>
+                                        <div class="keyword-metrics">
+                                            <span class="metric-value">$5.5</span>
+                                            <span class="metric-label">CPC</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Creative Analysis Module -->
+                            <div class="dashboard-module">
+                                <div class="module-header">
+                                    <h4><i class="fas fa-palette"></i> Creative Analysis</h4>
+                                    <div class="score-badge">88%</div>
+                                </div>
+                                
+                                <div class="creative-metrics">
+                                    <div class="metric-bar">
+                                        <span>CTA Effectiveness</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 45%"></div>
+                                        </div>
+                                        <span>45%</span>
+                                    </div>
+                                    
+                                    <div class="metric-bar">
+                                        <span>Visual Appeal</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 88%"></div>
+                                        </div>
+                                        <span>88%</span>
+                                    </div>
+                                    
+                                    <div class="metric-bar">
+                                        <span>Message Clarity</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 72%"></div>
+                                        </div>
+                                        <span>72%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Account Audits Module -->
+                            <div class="dashboard-module">
+                                <div class="module-header">
+                                    <h4><i class="fas fa-clipboard-check"></i> Account Audits</h4>
+                                    <span class="module-status">Complete</span>
+                                </div>
+                                
+                                <div class="audit-metrics">
+                                    <div class="audit-score">
+                                        <div class="score-item">
+                                            <span class="score-label">Budget</span>
+                                            <div class="score-value">70%</div>
+                                        </div>
+                                        <div class="score-item">
+                                            <span class="score-label">Structure</span>
+                                            <div class="score-value">88%</div>
+                                        </div>
+                                        <div class="score-item">
+                                            <span class="score-label">Targeting</span>
+                                            <div class="score-value">92%</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Budget Reallocation Module -->
+                            <div class="dashboard-module">
+                                <div class="module-header">
+                                    <h4><i class="fas fa-chart-pie"></i> Budget Reallocation</h4>
+                                    <span class="module-trend positive">+15%</span>
+                                </div>
+                                
+                                <div class="budget-chart">
+                                    <div class="budget-item">
+                                        <span>Campaign A</span>
+                                        <div class="budget-bar">
+                                            <div class="budget-fill" style="width: 65%"></div>
+                                        </div>
+                                        <span class="budget-amount">$1,250</span>
+                                    </div>
+                                    
+                                    <div class="budget-item">
+                                        <span>Campaign B</span>
+                                        <div class="budget-bar">
+                                            <div class="budget-fill" style="width: 35%"></div>
+                                        </div>
+                                        <span class="budget-amount">$850</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">AI-Powered Advertising Solutions</h2>
+                <p class="section-subtitle">Four modules working together to optimize your ad performance</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h3>Keyword Optimization</h3>
+                    <p>AI analyzes search patterns to identify high-intent keywords and automatically adjusts bids.</p>
+                    <div class="feature-stats">
+                        <div class="stat">
+                            <span class="value">+25%</span>
+                            <span class="label">CTR Increase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Creative Analysis</h3>
+                    <p>Machine learning evaluates ad creatives and predicts performance before launch.</p>
+                    <div class="feature-stats">
+                        <div class="stat">
+                            <span class="value">88%</span>
+                            <span class="label">Accuracy Rate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Account Audits</h3>
+                    <p>Continuous monitoring of account health with actionable improvement suggestions.</p>
+                    <div class="feature-stats">
+                        <div class="stat">
+                            <span class="value">92%</span>
+                            <span class="label">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Budget Reallocation</h3>
+                    <p>Dynamic budget optimization across campaigns based on real-time performance data.</p>
+                    <div class="feature-stats">
+                        <div class="stat">
+                            <span class="value">1.2x</span>
+                            <span class="label">ROAS Lift</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="case-studies" id="case-studies">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proven Results Across Industries</h2>
+                <p class="section-subtitle">See how businesses are achieving remarkable ROI with Ryze.ai</p>
+            </div>
+            
+            <div class="case-studies-grid">
+                <div class="case-study">
+                    <div class="case-header">
+                        <div class="case-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Food Delivery Service</h3>
+                    </div>
+                    
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="value">1.8x</div>
+                            <div class="label">ROAS Increase</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="value">-38%</div>
+                            <div class="label">CPA Reduction</div>
+                        </div>
+                    </div>
+                    
+                    <p class="case-description">
+                        "Ryze.ai identified high-performing dinner keywords we were missing, resulting in 52% more conversions."
+                    </p>
+                    
+                    <div class="case-footer">
+                        <div class="author">Michael Rodriguez</div>
+                        <div class="role">Marketing Director</div>
+                    </div>
+                </div>
+                
+                <div class="case-study">
+                    <div class="case-header">
+                        <div class="case-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <h3>E-commerce Fashion</h3>
+                    </div>
+                    
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="value">2.2x</div>
+                            <div class="label">ROAS Increase</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="value">92%</div>
+                            <div class="label">Creative Score</div>
+                        </div>
+                    </div>
+                    
+                    <p class="case-description">
+                        "Creative analysis module helped us identify which ad visuals performed best, increasing CTR by 65%."
+                    </p>
+                    
+                    <div class="case-footer">
+                        <div class="author">Sarah Khan</div>
+                        <div class="role">Head of Performance</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">Choose the perfect plan for your business needs</p>
+                
+                <div class="pricing-toggle">
+                    <span class="toggle-label active" data-period="monthly">Monthly</span>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="pricingToggle" class="toggle-input">
+                        <label for="pricingToggle" class="toggle-slider"></label>
+                    </div>
+                    <span class="toggle-label" data-period="yearly">Yearly <span class="discount-badge">Save 20%</span></span>
+                </div>
+            </div>
+            
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>Perfect for small businesses</p>
+                    </div>
+                    
+                    <div class="pricing-price">
+                        <div class="price-amount" data-monthly="499" data-yearly="399">
+                            <span class="currency">$</span>
+                            <span class="amount">499</span>
+                        </div>
+                        <div class="price-period">/month</div>
+                    </div>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 10,000 predictions/month</li>
+                        <li><i class="fas fa-check"></i> 5 automation workflows</li>
+                        <li><i class="fas fa-check"></i> Basic analytics dashboard</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li><i class="fas fa-check"></i> Up to 3 users</li>
+                    </ul>
+                    
+                    <a href="#" class="btn btn-outline btn-block">Start Free Trial</a>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p>For growing teams</p>
+                    </div>
+                    
+                    <div class="pricing-price">
+                        <div class="price-amount" data-monthly="999" data-yearly="799">
+                            <span class="currency">$</span>
+                            <span class="amount">999</span>
+                        </div>
+                        <div class="price-period">/month</div>
+                    </div>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 100,000 predictions/month</li>
+                        <li><i class="fas fa-check"></i> 25 automation workflows</li>
+                        <li><i class="fas fa-check"></i> Advanced analytics</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                        <li><i class="fas fa-check"></i> Up to 15 users</li>
+                        <li><i class="fas fa-check"></i> 2 AI chat assistants</li>
+                    </ul>
+                    
+                    <a href="#" class="btn btn-primary btn-block">Start Free Trial</a>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>For large organizations</p>
+                    </div>
+                    
+                    <div class="pricing-price">
+                        <div class="price-amount">
+                            <span class="currency">$</span>
+                            <span class="amount">Custom</span>
+                        </div>
+                        <div class="price-period">/month</div>
+                    </div>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited predictions</li>
+                        <li><i class="fas fa-check"></i> Unlimited workflows</li>
+                        <li><i class="fas fa-check"></i> Custom analytics</li>
+                        <li><i class="fas fa-check"></i> 24/7 dedicated support</li>
+                        <li><i class="fas fa-check"></i> Unlimited users</li>
+                        <li><i class="fas fa-check"></i> Custom AI solutions</li>
+                    </ul>
+                    
+                    <a href="#" class="btn btn-outline btn-block">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to optimize your ad performance?</h2>
+                <p>Join thousands of businesses already leveraging our AI solutions.</p>
+                <a href="#" class="btn btn-primary btn-large">Start Free Trial</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">Ryze.ai</span>
+                    </a>
+                    <p>AI-powered advertising optimization platform</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">API</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="about.html">About</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Blog</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Privacy</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ryze.ai. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
